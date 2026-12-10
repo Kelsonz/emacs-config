@@ -1,0 +1,48 @@
+amx-items
+auto-save-list
+bookmarks
+elpa
+history
+custom.el
+custom.el~
+org-roam.db
+
+# macOS
+.DS_Store
+
+# Runtime state
+.last-package-update-day
+recentf
+tramp
+transient/
+var/
+
+# Secrets and API keys
+lisp/secret.el
+
+# 本机私有覆盖（路径、字体等）
+lisp/local.el
+
+# Native compilation cache
+eln-cache/
+
+# Backup files
+*.bak
+*.bak-*
+*.~undo-tree~
+.qoder/
+
+# 本地/临时产物（不纳入版本管理）
+.dsh-relay/
+preview/
+
+# Emacs 编译 / 临时产物
+*.elc
+build/
+ltximg/
+test-tmp/
+#*#
+*~
+.dir-locals.el
+.org-id-locations
+*.sqlite
